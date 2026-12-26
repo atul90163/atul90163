@@ -37,7 +37,7 @@ WhyShy Web Design Agency | October 2024 – Present
 ### 📫 Connect With Me
 
 - Email: atulkumar90163@gmail.com
-- LinkedIn: Add your LinkedIn profile URL
+- LinkedIn: https://www.linkedin.com/in/atul-kumar-upadhyay-56708b1b6/
 
 ---
 ⭐ Always learning and building better web applications.
